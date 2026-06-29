@@ -1,0 +1,8 @@
+# Normalize line endings to LF in the repo; check out as native on each OS
+* text=auto eol=lf
+
+# Force binary files to never be touched
+*.db binary
+*.pyc binary
+*.png binary
+*.ico binary
